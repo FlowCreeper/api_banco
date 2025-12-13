@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "api-banco"
+version = "0.1.0"
+description = ""
+authors = ["FlowCreeper <caiocoutinho2012@hotmail.com>"]
+package-mode = false
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = {extras = ["standard"], version = "^0.124.4"}
+pyjwt = "^2.10.1"
+alembic = "^1.17.2"
+pydantic-settings = "^2.12.0"
+sqlalchemy = "^2.0.45"
+databases = {extras = ["aiosqlite"], version = "^0.9.0"}
+bcrypt = "^5.0.0"
+
+
+[tool.poetry.group.dev.dependencies]
+cleanpy = "^0.5.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
